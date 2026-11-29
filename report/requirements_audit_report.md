@@ -36,7 +36,7 @@
 
 课程模板要求个人报告最多 10 页（不含参考文献），用学术英语，围绕个人问题、共享 Group3 原型、个人新增实验、结果解释、限制和 AI assistance disclosure 展开。最终个人报告已经明确引用 Group3 原型作为共享项目背景，并说明 ZOU Zheng 独立完成软件开发、自动化评测、结果分析和报告编写。报告包含 15 份 PDF、30 次模式运行、三项指标、基线对照、审计证据截图、当前 Tkinter UI、个人限制分析和 APA 7 参考文献。
 
-最终个人报告文件为 `report/ZOU_Zheng_3229475_Auditable_Cross_Page_PDF_Table_Reconstruction.docx`，同时提供 PDF 版本。最终渲染为 4 页，其中参考文献位于最后一页，低于 10 页上限；当前版本没有模板提示语或未完成的个人信息。
+最终个人报告文件为 `report/ZOU_Zheng_3229475_Auditable_Cross_Page_PDF_Table_Reconstruction.docx`，同时提供 PDF 版本。加入 10 行以内的核心代码片段并将图注重新编号后，最终渲染为 5 页，正文约 4 页，参考文献从第 4 页开始并延续到第 5 页，低于 10 页上限；当前版本没有模板提示语或未完成的个人信息。
 
 ## 3. 代码符合性矩阵
 
