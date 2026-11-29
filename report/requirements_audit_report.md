@@ -34,7 +34,9 @@
 
 ### 2.3 个人报告要求
 
-课程模板要求个人报告最多 10 页（不含参考文献），用学术英语，围绕个人问题、继承的小组代码、个人新增实验、结果解释、限制和 AI assistance disclosure 展开。当前个人扩展是路线 A 鲁棒性评测套件，已经有独立的生成、真值、批量运行、指标和失败案例代码。
+课程模板要求个人报告最多 10 页（不含参考文献），用学术英语，围绕个人问题、共享 Group3 原型、个人新增实验、结果解释、限制和 AI assistance disclosure 展开。最终个人报告已经明确引用 Group3 原型作为共享项目背景，并说明 ZOU Zheng 独立完成软件开发、自动化评测、结果分析和报告编写。报告包含 15 份 PDF、30 次模式运行、三项指标、基线对照、审计证据截图、当前 Tkinter UI、个人限制分析和 APA 7 参考文献。
+
+最终个人报告文件为 `report/ZOU_Zheng_3229475_Auditable_Cross_Page_PDF_Table_Reconstruction.docx`，同时提供 PDF 版本。最终渲染为 4 页，其中参考文献位于最后一页，低于 10 页上限；当前版本没有模板提示语或未完成的个人信息。
 
 ## 3. 代码符合性矩阵
 
@@ -52,6 +54,7 @@
 | 批量 baseline/improved 评测 | `test/evaluate.py` | 已实现 |
 | 失败案例明细 | `test/evaluate.py` | 已实现，包含错误类型、PDF 和页码 |
 | VS Code 可运行配置 | `.vscode/` | 已提供 tasks 和 launch 配置 |
+| 本地课堂演示 UI | `ui.py` | 已实现，使用 Tkinter，不新增第三方依赖 |
 
 ## 4. 已发现并修正的问题
 
@@ -77,9 +80,10 @@ python test\evaluate.py --data-dir test\data --output-dir test\results
 
 ## 6. 提交前清单
 
-- [ ] 替换个人报告中的姓名、学号、Section、Group 和项目链接；
-- [ ] 将个人报告文件名改为 `YourName_StudentID_TopicName.docx`；
-- [ ] 小组报告补齐 3 个专利和 3 个真实 agent error 证据；
-- [ ] 将最终代码、README、`.vscode` 配置和评测脚本一起压缩或提交私有仓库；
-- [ ] 若不提交本地 JRE，确保 README 中的 Java 安装说明保留；
-- [ ] 在最终环境重新运行完整评测，并把新的 `summary_results.csv` 作为报告证据。
+- [x] 个人报告已填写姓名、学号、Section、Group 和项目链接；
+- [x] 个人报告已改为 `ZOU_Zheng_3229475_Auditable_Cross_Page_PDF_Table_Reconstruction.docx`，并提供 PDF 版本；
+- [x] 最终环境已重新运行完整评测，30 个模式-样本组合成功，`summary_results.csv` 已核对；
+- [x] 最终个人报告已包含终端、汇总结果、审计日志和冲突报告证据；
+- [x] 最终代码、README、`.vscode` 配置、UI 和评测脚本已提交 GitHub 并加入本地 ZIP；
+- [x] README 保留 Java 安装说明，UI 会优先使用项目内 JRE；
+- [ ] 小组报告仍需由全组补齐 3 个专利的最终核验信息和 3 个真实 agent error 证据。
