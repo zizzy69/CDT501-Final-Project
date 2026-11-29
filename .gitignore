@@ -4,6 +4,7 @@ __pycache__/
 **/__pycache__/
 *.pyc
 .report_tmp*/
+.report_qa_final/
 package_stage/
 demo_output/
 demo_baseline/
